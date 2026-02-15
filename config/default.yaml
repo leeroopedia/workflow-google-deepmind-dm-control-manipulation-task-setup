@@ -1,0 +1,32 @@
+# Default configuration for dm_control manipulation task setup.
+
+# Task selection
+task:
+  # Task name from the manipulation registry.
+  # Available tasks include:
+  #   reach_site_features, reach_duplo_features, reach_site_vision, reach_duplo_vision,
+  #   lift_brick_features, lift_brick_vision, lift_large_box_features, lift_large_box_vision,
+  #   place_brick_features, place_brick_vision, place_cradle_features, place_cradle_vision,
+  #   reassemble5_vision, reassemble5_features,
+  #   stack2_vision, stack2_features
+  name: "reach_site_features"
+  seed: null  # Random seed for reproducibility (null = random)
+
+# Episode configuration
+episode:
+  time_limit: 10.0  # Episode duration in seconds
+  num_episodes: 5   # Number of episodes to run
+
+# Rendering configuration
+rendering:
+  # OpenGL backend: "glfw", "egl", "osmesa", or null (auto-detect)
+  backend: null
+  # Camera settings for rendering frames
+  camera:
+    height: 240
+    width: 320
+    camera_id: "front_close"
+
+# Logging
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
